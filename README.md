@@ -1,5 +1,7 @@
 # Prisma Archers
 
+[![Build Android](https://github.com/EldoFarias/prisma-archers/actions/workflows/android.yml/badge.svg)](https://github.com/EldoFarias/prisma-archers/actions/workflows/android.yml) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-1b2446)](LICENSE) ![Android 7.0 ou superior](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin e Jetpack Compose](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
+
 Jogo casual 2D para Android: duelos de arqueiros por turnos. Arraste o dedo para trás, mire e solte;
 acerte o corpo para tirar vida ou a cabeça para vencer na hora, com câmera lenta e bonecos de pano.
 Kotlin + Jetpack Compose (desenho em Canvas, sem engine), monetizado só com AdMob, publicado só na Play Store.
